@@ -121,8 +121,10 @@ button,summary{cursor:pointer}
 .news-date{display:block;font-size:18px;letter-spacing:0;color:var(--muted);text-transform:none;margin-bottom:7px}
 .home-events{padding:28px 0 0;margin-top:18px;border-top:1px solid var(--line)}
 .home-events h2{font-size:28px;line-height:1.3;margin-bottom:20px}
-.home-events ul{margin:0;padding:0;list-style:none}
-.home-events li{font-size:19px;line-height:1.6;padding:0 0 12px 112px;margin:0;position:relative}
+.home-events>ul{margin:0;padding:0;list-style:none}
+.home-events>ul>li{font-size:19px;line-height:1.6;padding:0 0 12px 112px;margin:0;position:relative}
+.home-events>ul>li>ul{list-style:disc;margin:6px 0 2px;padding-left:24px}
+.home-events>ul>li>ul>li{padding:0;margin:4px 0}
 .home-events a{font-weight:400}
 .sponsors{padding-top:28px;border-top:1px solid var(--line);text-align:left}
 .sponsors h2{font-size:30px;margin-bottom:8px}
@@ -381,7 +383,7 @@ button,summary{cursor:pointer}
 
 @media(max-width:520px){
   .application-index{grid-template-columns:1fr;gap:10px}
-  .home-news-list>li,.home-events li{padding:0 0 14px}
+  .home-news-list>li,.home-events>ul>li{padding:0 0 14px}
   .home-news-list .news-date,.home-events .news-date{position:static;display:inline;width:auto;margin-right:8px}
 }
 
