@@ -24,7 +24,7 @@ NAV = [
     ('Applications', 'applications.html', []),
     ('Publications', 'publications.html', [
         ('Selected Publications', 'publications.html'),
-        ('Full Bibliography', 'bibliography.html'),
+        ('Full Publications List', 'bibliography.html'),
     ]),
     ('People', 'people.html', [
         ('Current Members', 'people.html'),

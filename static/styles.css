@@ -160,6 +160,7 @@ button,summary{cursor:pointer}
 .intro{max-width:930px}
 .actions{display:flex;align-items:center;gap:12px 24px;flex-wrap:wrap;margin-top:18px}
 .actions>a:not(.button){font-size:18px}
+.publication-list-link{margin:0 0 20px}
 .tag,.meta{color:var(--muted);font-size:18px;line-height:1.7}
 .related,.collab{background:transparent;padding:16px 0;margin:24px 0;border-top:1px solid var(--line)}
 .related>p:first-child{font:600 18px/1.5 var(--sans);text-transform:none;letter-spacing:0;margin-bottom:15px}
