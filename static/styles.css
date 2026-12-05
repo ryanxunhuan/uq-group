@@ -53,7 +53,6 @@ address { font-style: normal; }
 .site-main { padding-block: 2rem 2.65rem; min-height: 50vh; overflow-wrap: break-word; }
 .site-main:focus:not(:focus-visible) { outline: 0; }
 
-/* One masthead, shared by the whole site. */
 .header-inner {
   position: relative; display: flex; align-items: center; justify-content: space-between;
   gap: 1.25rem; min-height: 4.65rem; border-bottom: 1px solid #a7b2b9;
@@ -83,7 +82,6 @@ details[open] > summary .nav-chevron { transform: translateY(.1em) rotate(225deg
 .nav-submenu [aria-current="page"] { font-weight: 650; }
 .mobile-menu { display: none; }
 
-/* A compact introduction and an index in the margins of the homepage. */
 .home-intro { padding: .15rem 0 1.55rem; }
 .home-intro h1 { font-size: clamp(2.18rem, 4.1vw, 3.1rem); line-height: 1.1; letter-spacing: -.025em; font-weight: 550; }
 .home-intro h1 span { display: block; }
@@ -121,7 +119,6 @@ details[open] > summary .nav-chevron { transform: translateY(.1em) rotate(225deg
 .footer-inner p { margin: 0; }
 .back-top { margin-inline-start: auto; }
 
-/* Page headings, prose and shared text navigation. */
 .page-intro { margin-bottom: 1.15rem; }
 .page-intro h1 { max-width: 38ch; }
 .page-intro .intro { max-width: 80ch; margin-top: .7rem; }
@@ -149,7 +146,6 @@ details[open] > summary .nav-chevron { transform: translateY(.1em) rotate(225deg
 .research-section .related li { margin: 0; }
 .page-research .theme-toc { padding-bottom: 1rem; }
 
-/* The story collection reads as a thematic table of contents. */
 .story-theme { display: grid; grid-template-columns: minmax(13.5rem, 1fr) minmax(0, 2.3fr); gap: var(--column-gap); align-items: start; border-top: 1px solid var(--rule); padding-block: 1.15rem .85rem; }
 .section.story-theme + .story-theme { margin-top: 0; }
 .story-theme h2 { font-size: 1.48rem; }
@@ -167,7 +163,6 @@ details[open] > summary .nav-chevron { transform: translateY(.1em) rotate(225deg
 .panel-label { font-size: 1rem; color: var(--muted); margin-bottom: .34rem; }
 .article-figure figcaption { margin-top: .65rem; }
 
-/* Applications and selected papers use short entries and original figures. */
 .application-area { display: grid; grid-template-columns: minmax(0, 1fr) minmax(11rem, 15.5rem); gap: var(--column-gap); align-items: start; border-top: 1px solid var(--rule); padding: 1.15rem 0; }
 .application-copy > p { margin-top: .35rem; }
 .application-copy > p > strong { color: var(--muted); font-weight: 520; }
@@ -204,7 +199,6 @@ details[open] > summary .nav-chevron { transform: translateY(.1em) rotate(225deg
 .bibliography li { margin: 0 0 .55rem; padding-inline-start: .28rem; line-height: 1.46; overflow-wrap: anywhere; }
 .bibliography li::marker { color: var(--muted); font-variant-numeric: tabular-nums; }
 
-/* A directory with room for names, affiliations and co-advisors. */
 .pi-block { display: grid; grid-template-columns: 10rem minmax(0, 1fr); gap: 1.3rem; align-items: start; margin: .65rem 0 1.45rem; max-width: 57rem; }
 .pi-block img { width: 100%; }
 .pi-block p { margin-top: .38rem; }
@@ -250,7 +244,6 @@ details[open] > summary .nav-chevron { transform: translateY(.1em) rotate(225deg
   .institution { border: 0; padding: 0; }
 }
 
-/* Native disclosures keep navigation usable with a keyboard or with JS off. */
 @media (max-width: 63rem) {
   .desktop-nav { display: none; }
   .mobile-menu { display: block; }

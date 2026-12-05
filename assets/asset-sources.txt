@@ -1,27 +1,22 @@
-uq-logo.png	https://uq.engin.umich.edu/wp-content/uploads/sites/521/2021/02/UQ-logo-2.png
-xun-huan.jpg	https://uq.engin.umich.edu/wp-content/uploads/sites/521/2021/02/unnamed.jpg
-chen-cheng.jpeg	https://uq.engin.umich.edu/wp-content/uploads/sites/521/2024/01/Chen_Cheng_scaled-scaled.jpeg
-caleb-dahlke.jpg	https://uq.engin.umich.edu/wp-content/uploads/sites/521/2024/09/Caleb_Dahlke_scaled.jpg
-nan-feng.jpg	https://uq.engin.umich.edu/wp-content/uploads/sites/521/2023/08/Nan_Feng_scaled-768x1020.jpg
-nathaly-villacis.jpg	https://uq.engin.umich.edu/wp-content/uploads/sites/521/2025/09/Nathaly_Villacis_scaled-768x1021.jpg
-biao-chen.jpg	https://uq.engin.umich.edu/wp-content/uploads/sites/521/2024/08/Biao_Chen_scaled-768x1019.jpg
-codie-kawaguchi-web.jpg	User-provided attachment: FiedlerKawaguchi_Codie.JPG; resized to 800 x 1200 pixels and JPEG-compressed for the web, no retouching.
-hongfan-chen.jpg	https://uq.engin.umich.edu/wp-content/uploads/sites/521/2022/09/Hongfan_Chen_scaled-768x1020.jpg
-ellen-meyer.jpg	https://uq.engin.umich.edu/wp-content/uploads/sites/521/2024/08/Ellen_Meyer_scaled-768x1005.jpg
-geodgp-global-dbh.png	https://csem.engin.umich.edu/GeoDGP/assets/regular_still_last_dBH.png
-geodgp-polar-dbh.png	https://csem.engin.umich.edu/GeoDGP/assets/polar_still_last_dBH.png
-outing-20230721-shiangmi.jpg	User-provided attachment: 20230721_group_ShiangMi.jpg; original photograph preserved. Displayed without an enlargement link.
-outing-20241117-pinckney-2.jpg	User-provided attachment: 20241117_group_Pinckney_2.jpg; original photograph preserved. Gallery uses a CSS display crop without an enlargement link.
-outing-20241117-pinckney-3.jpg	User-provided attachment: 20241117_group_Pinckney_3.jpg; original photograph preserved. Gallery uses a CSS display crop without an enlargement link.
-outing-202412-agu.jpg	User-provided attachment: 20241210_AGU.jpg; original photograph preserved and displayed without an enlargement link.
-outing-202507-usnccm.jpg	User-provided attachment: 202507_USNCCM.jpg; original photograph preserved and displayed without an enlargement link.
-outing-202409-more-1.jpg	User-provided attachment: 202409_MORe_1.jpg; original photograph preserved and displayed without an enlargement link.
-outing-202409-more-2.jpg	User-provided attachment: 202409_MORe_2.jpg; original photograph preserved and displayed without an enlargement link.
-outing-202512-everest-sherpa-1.jpg	User-provided attachment: 202512_Everest_Sherpa_1.jpg; original photograph preserved and displayed without an enlargement link.
-outing-202512-everest-sherpa-2.jpg	User-provided attachment: 202512_Everest_Sherpa_2.jpg; original photograph preserved and displayed without an enlargement link.
-outing-202512-yost-skating-2.jpg	User-provided attachment: 202512_Yost_Skating_2.jpg; original photograph preserved and displayed without an enlargement link.
+Photography
 
-Inline Google Scholar and ORCID icons in content/home.html and publication page introductions: Simple Icons (CC0), retrieved 2026-10-05.
+Carla Nathaly Villacís Núñez portrait © 2019 Michigan Photography.
+Hongfan Chen portrait © 2022 Michigan Photography.
+https://photography.umich.edu/
+
+Other portraits and group outing photographs are from the UQ & SciML Group collection.
+
+Scientific figures
+
+Paper citations, figure sources, and license details are listed in papers/figure-credits.json, papers/application-thumbnail-credits.json, and papers/publication-thumbnail-credits.json.
+The non-exclusive arXiv license covers distribution by arXiv. Reuse of those figures is subject to the copyright holders’ terms.
+
+Geomagnetic forecast image from GeoDGP, University of Michigan.
+https://csem.engin.umich.edu/GeoDGP/
+
+Icons
+
+Google Scholar and ORCID icons by Simple Icons (CC0).
 https://github.com/simple-icons/simple-icons/blob/develop/icons/googlescholar.svg
 https://github.com/simple-icons/simple-icons/blob/develop/icons/orcid.svg
 https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md

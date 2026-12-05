@@ -134,8 +134,12 @@ def main():
     if not re.fullmatch(r'(?:/[A-Za-z0-9_.-]+)*', base):
         parser.error('base-path must contain only URL-safe path components')
     PUBLIC.mkdir(exist_ok=True)
-    # Copy over generated files; never modify the reviewed sources or another site.
-    shutil.copytree(ROOT / 'assets', PUBLIC / 'assets', dirs_exist_ok=True)
+    source_assets = ROOT / 'assets'
+    published_assets = PUBLIC / 'assets'
+    shutil.copytree(source_assets, published_assets, dirs_exist_ok=True)
+    for path in published_assets.rglob('*'):
+        if path.is_file() and not (source_assets / path.relative_to(published_assets)).is_file():
+            path.unlink()
     shutil.copytree(ROOT / 'static', PUBLIC, dirs_exist_ok=True)
     asset_versions = {
         'style_version': sha256((PUBLIC / 'styles.css').read_bytes()).hexdigest()[:12],

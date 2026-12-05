@@ -130,7 +130,6 @@ def main():
         fail(f"Output directory is missing: {public}. Run python3 build.py first.")
 
     expected = {p.name for p in (SITE_ROOT / "content" / "pages").glob("*.html")}
-    # The homepage is assembled from content/home.html and the news archive.
     expected.update(("index.html", "404.html"))
     actual = {p.name for p in html_files}
     if expected != actual:

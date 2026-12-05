@@ -1,5 +1,4 @@
 'use strict';
-// Progressive enhancement: every publication remains readable without JavaScript.
 const search = document.querySelector('#paper-search');
 if (search) {
   const bibliography = document.body.classList.contains('page-bibliography');
@@ -51,7 +50,6 @@ const closeDisclosures = except => disclosures.forEach(item => {
   if (item !== except) item.open = false;
 });
 
-// Native disclosures support touch, keyboard, and navigation without JavaScript.
 disclosures.forEach(item => {
   item.addEventListener('toggle', () => {
     if (item.open) closeDisclosures(item);
