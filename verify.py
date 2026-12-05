@@ -178,14 +178,16 @@ def main():
             return
         if value.startswith("/"):
             # A 404 is served at the missing URL, potentially in any directory.
-            # Its single home link is configured by --base-path at build time.
-            if owner.name == "404.html" and attribute == "href" and parts.path.endswith("/index.html"):
-                if not (public / "index.html").is_file():
-                    fail("404.html: configured home link has no generated index.html")
+            # Its home link and stylesheet use the configured deployment prefix.
+            resource = parts.path.rsplit("/", 1)[-1]
+            if owner.name == "404.html" and attribute == "href" and resource in ("index.html", "styles.css"):
+                if not (public / resource).is_file():
+                    fail(f"404.html: configured link has no generated {resource}")
                 elif any(part in (".", "..") for part in unquote(parts.path).split("/")):
-                    fail("404.html: configured home link contains path traversal")
+                    fail("404.html: configured link contains path traversal")
                 else:
-                    checks["configured_404_home_links"] += 1
+                    counter = "configured_404_home_links" if resource == "index.html" else "configured_404_stylesheets"
+                    checks[counter] += 1
                 return
             fail(f"{owner.name}: root-relative {attribute} {value!r} breaks repository hosting")
             return

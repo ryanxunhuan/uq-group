@@ -92,7 +92,7 @@ if (menu) {
   });
 }
 
-window.matchMedia('(max-width: 1120px)').addEventListener('change', () => {
+window.matchMedia('(max-width: 63rem)').addEventListener('change', () => {
   closeDisclosures();
   if (menu) menu.open = false;
 });

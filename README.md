@@ -31,7 +31,7 @@ Open [the local preview](http://127.0.0.1:8767/). Stop the preview server with C
 
 Keep internal links relative, such as `people.html` or `assets/example.png`. These work both at an account site and under a repository path. Avoid leading slashes such as `/people.html`. Page names are case-sensitive on GitHub Pages.
 
-The workflow obtains the repository's hosting path from GitHub automatically. This path is needed only for the custom 404 page's home link, because a missing page may be requested from any directory. The local build defaults to `/`; a manual build for a repository can use `python3 build.py --base-path /REPOSITORY`.
+The workflow obtains the hosting path from GitHub so the 404 page can load its stylesheet and link home from any directory. The local build defaults to `/`. To build for a repository path, use `python3 build.py --base-path /REPOSITORY`.
 
 The build automatically takes the first five announcements from `content/pages/news.html` for the home page. Add new announcements at the top of that archive, and keep older announcements below them. Each announcement needs a unique `id` beginning with `news-`, following the existing entries. Edit upcoming events in `content/events.html`; these remain separate from the news chronology.
 

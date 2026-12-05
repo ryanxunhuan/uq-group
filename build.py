@@ -113,11 +113,10 @@ def render_navigation(key, active):
     return '<ul class="nav-list">' + ''.join(items) + '</ul>'
 
 
-def render_page(key, body, meta):
+def render_page(key, body, meta, asset_versions):
     shell = (ROOT / 'templates/page.html').read_text()
     links = render_navigation(key, meta.get('active'))
-    style_version = sha256((ROOT / 'static/styles.css').read_bytes()).hexdigest()[:12]
-    replacements = {'title': escape(meta['title']), 'description': escape(meta['description'], quote=True), 'page': key, 'navigation': links, 'body': body, 'style_version': style_version}
+    replacements = {'title': escape(meta['title']), 'description': escape(meta['description'], quote=True), 'page': key, 'navigation': links, 'body': body, **asset_versions}
     for name, value in replacements.items():
         shell = shell.replace('{{'+name+'}}', value)
     return shell
@@ -129,7 +128,7 @@ def search_controls(full=False):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--base-path', default='', help='GitHub repository path, used by the 404 home link only.')
+    parser.add_argument('--base-path', default='', help='GitHub repository path for links on the 404 page.')
     args = parser.parse_args()
     base = '/' + args.base_path.strip('/') if args.base_path.strip('/') else ''
     if not re.fullmatch(r'(?:/[A-Za-z0-9_.-]+)*', base):
@@ -138,6 +137,10 @@ def main():
     # Copy over generated files; never modify the reviewed sources or another site.
     shutil.copytree(ROOT / 'assets', PUBLIC / 'assets', dirs_exist_ok=True)
     shutil.copytree(ROOT / 'static', PUBLIC, dirs_exist_ok=True)
+    asset_versions = {
+        'style_version': sha256((PUBLIC / 'styles.css').read_bytes()).hexdigest()[:12],
+        'script_version': sha256((PUBLIC / 'site.js').read_bytes()).hexdigest()[:12],
+    }
     meta = json.loads((ROOT / 'content/page-meta.json').read_text())
     meta['index'] = {'title':'UQ–SciML Group', 'description':'Xun Huan’s research group at the University of Michigan. Bayesian experimental design, scientific machine learning, and computational uncertainty quantification.', 'active':'Home'}
     for key, info in meta.items():
@@ -148,10 +151,13 @@ def main():
         elif key == 'bibliography':
             position = body.index('</section>') + len('</section>')
             body = body[:position] + search_controls(full=True) + body[position:]
-        (PUBLIC / (key+'.html')).write_text(render_page(key,body,info))
+        elif key == 'news':
+            body = display_dates(body)
+        (PUBLIC / (key+'.html')).write_text(render_page(key, body, info, asset_versions))
     (PUBLIC / '.nojekyll').write_text('')
-    # Inline CSS makes the error page independent of the missing URL's depth.
-    error = (ROOT/'templates/404.html').read_text().replace('{{home}}',escape(base+'/index.html',quote=True))
+    # The browser resolves both links from the missing page's URL.
+    error = (ROOT / 'templates/404.html').read_text().replace('{{base_path}}', escape(base, quote=True))
+    error = error.replace('{{style_version}}', asset_versions['style_version'])
     (PUBLIC/'404.html').write_text(error)
     print(f'Built {len(meta)} content pages and 404.html in {PUBLIC}')
 
