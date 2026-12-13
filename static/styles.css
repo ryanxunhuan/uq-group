@@ -225,6 +225,13 @@ details[open] > summary .nav-chevron { transform: translateY(.1em) rotate(225deg
 .outing-photo--portrait { aspect-ratio: 3/4; }
 .outing-photo--pinckney-two img { position: absolute; max-width: none; width: 174.231%; height: auto; left: -41.346%; top: -31.026%; }
 .outing-photo--pinckney-three img { position: absolute; max-width: none; width: 194.048%; height: auto; left: -52.381%; top: -31.746%; }
+.outing-photo--talk img { position: absolute; max-width: none; height: auto; }
+.outing-photo--usnccm-2 img { width: 104.167%; left: 0.000%; top: 0.000%; }
+.outing-photo--siam-cse-4 img { width: 126.582%; left: -2.532%; top: -13.924%; }
+.outing-photo--siam-cse-3 img { width: 121.951%; left: -13.415%; top: -97.561%; }
+.outing-photo--wccm img { width: 104.167%; left: -1.042%; top: -3.900%; }
+.outing-photo--siam-mpe-1 img { width: 119.048%; left: -7.143%; top: -13.095%; }
+.outing-photo--siam-mpe-2 img { width: 151.515%; left: -48.030%; top: -11.364%; }
 .outing-gallery figcaption { color: var(--body); }
 .outing-date { display: block; }
 .contact-grid { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(15rem, 1fr); gap: var(--column-gap); }
