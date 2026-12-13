@@ -142,6 +142,7 @@ def main():
             path.unlink()
     shutil.copytree(ROOT / 'static', PUBLIC, dirs_exist_ok=True)
     asset_versions = {
+        'notes_version': sha256((PUBLIC / 'notes.js').read_bytes() + (PUBLIC / 'notes.css').read_bytes()).hexdigest()[:12],
         'style_version': sha256((PUBLIC / 'styles.css').read_bytes()).hexdigest()[:12],
         'script_version': sha256((PUBLIC / 'site.js').read_bytes()).hexdigest()[:12],
     }
