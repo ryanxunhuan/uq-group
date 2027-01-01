@@ -33,6 +33,18 @@
       "evidence_url": "https://arxiv.org/abs/2507.07359v1"
     }
   },
+  "https://arxiv.org/abs/2612.51162": {
+    "file": "assets/papers/cvar-ig-fig1-two-densities.svg",
+    "figure_label": "Figure 1",
+    "credit": "Meyer, Dahlke, and Huan (2026), arXiv:2612.51162v1, Figure 1.",
+    "source_url": "https://arxiv.org/html/2612.51162v1#S1.F1",
+    "asset_source_url": "https://arxiv.org/html/2612.51162v1/two_densities.svg",
+    "license": {
+      "name": "arXiv non-exclusive distribution license",
+      "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/license.html",
+      "evidence_url": "https://arxiv.org/abs/2612.51162v1"
+    }
+  },
   "https://arxiv.org/abs/2404.13056": {
     "file": "assets/papers/voed-flows-fig1-diagram.png",
     "figure_label": "Figure 1",
